@@ -3,7 +3,7 @@
 Predicts which community health workers are at risk of attrition from visit load and payment-delay patterns so programs can intervene early.
 
 ## Overview
-This repository is **Project 13** in an AI-for-Health/Financing portfolio. It is a self-contained, runnable Python implementation using **simulated data** to demonstrate the approach end-to-end. Swap the synthetic data generator for your own dataset (real claims, enrollments, or budgets) to plug into a real deployment.
+This repository is another project, part of my AI for Health Financing portfolio. It is a self-contained, runnable Python implementation using **simulated data** to demonstrate the approach end-to-end. Swap the synthetic data generator for your own dataset (real claims, enrollments, or budgets) to plug into a real deployment.
 
 ## Getting started
 ```bash
